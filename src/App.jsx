@@ -5,7 +5,6 @@ import {
   VolumeX, 
   Sun, 
   Moon, 
-  Calendar, 
   MapPin, 
   ChevronDown,
   CheckCircle,
@@ -23,7 +22,6 @@ const symbols = {
   emDash: "—",
   heart: "♥",
   ring: "💍",
-  calendar: "📅",
   clock: "🕒",
   mosque: "🕌",
   herb: "🌿",
@@ -119,17 +117,6 @@ function CountdownSection() {
     { value: seconds, label: "Seconds", arabic: "ثَوَانِ" }
   ];
 
-  const handleSaveDate = () => {
-    confetti({
-      particleCount: 80,
-      spread: 70,
-      origin: { y: 0.7 }
-    });
-
-    const googleCalendarUrl = `https://www.google.com/calendar/render?action=TEMPLATE&text=Marriage%20Ceremony%3A%20Fathima%20Thahniya%20%26%20Muhammed%20Midlaj&dates=20260815T060000Z/20260815T093000Z&details=Cordially%20request%20the%20honour%20of%20your%20presence%20to%20grace%20the%20occasion%20of%20the%20marriage%20ceremony%20of%20Fathima%20Thahniya%20%26%20Muhammed%20Midlaj.&location=Kollolath%20House%2C%20Kerala`;
-    window.open(googleCalendarUrl, '_blank');
-  };
-
   return (
     <section className="section countdown-section">
       <motion.div
@@ -158,15 +145,6 @@ function CountdownSection() {
         <div className="cd-date-line">
           15 {symbols.middleDot} 08 {symbols.middleDot} 2026
         </div>
-
-        <motion.button
-          className="save-date-btn"
-          whileHover={{ scale: 1.04 }}
-          whileTap={{ scale: 0.96 }}
-          onClick={handleSaveDate}
-        >
-          {symbols.calendar} Save the Date
-        </motion.button>
       </motion.div>
     </section>
   );

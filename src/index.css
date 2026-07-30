@@ -1399,33 +1399,6 @@ body[data-theme="blue"],
   text-align: center;
 }
 
-.save-date-btn {
-  color: var(--gold);
-  border: 1px solid var(--gold);
-  letter-spacing: 2px;
-  text-transform: uppercase;
-  cursor: pointer;
-  background: transparent;
-  border-radius: 40px;
-  justify-content: center;
-  align-items: center;
-  gap: 8px;
-  padding: 12px 28px;
-  font-family: 'Playfair Display', serif;
-  font-size: 14px;
-  font-weight: 600;
-  transition: transform 0.2s ease, background-color 0.2s ease;
-  display: inline-flex;
-  box-shadow: 0 8px 18px var(--gold-glow);
-  margin: 0 auto;
-}
-
-.save-date-btn:hover {
-  background: var(--gold);
-  color: #ffffff;
-  transform: scale(1.04);
-}
-
 /* Dua Card Section */
 .dua-card {
   background: var(--surface-gradient);
